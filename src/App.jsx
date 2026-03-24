@@ -11,11 +11,11 @@ const stats = [
 ];
 
 const services = [
-  { title: 'Individual Counseling', text: 'Personalized support for emotional resilience', icon: '🧠' },
+  { title: 'Individual Counselling', text: 'Personalized support for emotional resilience', icon: '🧠' },
   { title: 'Anxiety & Stress Management', text: 'Practical strategies to regain calm', icon: '🌿' },
   { title: 'Depression Support', text: 'Compassionate care during hard times', icon: '☀️' },
   { title: 'Child Assessment', text: 'Development-focused psychological evaluation', icon: '🧩' },
-  { title: 'Adolescent Counseling', text: 'Guidance through critical growth phases', icon: '🌱' },
+  { title: 'Adolescent Counselling', text: 'Guidance through critical growth phases', icon: '🌱' },
   { title: 'Couples Therapy', text: 'Rebuilding trust and connection', icon: '💞' },
   { title: 'Personality Assessment', text: 'Evidence-based self-discovery tools', icon: '🔍' }
 ];
@@ -31,13 +31,13 @@ const education = [
 const experiences = [
   { role: 'Counselling Psychologist', org: 'Sarvagya Ayush Clinic', dur: '2024 - Present', bullets: ['Individual therapy', 'Personality evaluation', 'Support groups'] },
   { role: 'Intern', org: 'IHBAS', dur: '2023', bullets: ['Clinical observation', 'Report writing', 'Psychometric tests'] },
-  { role: 'Intern', org: 'Bhartiya Parivardhan Sanstha', dur: '2022', bullets: ['Child behavior support', 'Family counseling prep'] },
+  { role: 'Intern', org: 'Bhartiya Parivardhan Sanstha', dur: '2022', bullets: ['Child behavior support', 'Family counselling prep'] },
   { role: 'Teacher', org: 'St. Moral Public School', dur: '2021 - 2022', bullets: ['English & SEL curriculum', 'Student mentoring'] },
   { role: 'Self-Employed Psychologist', org: 'Freelance', dur: '2020 - Present', bullets: ['Remote sessions', 'Workshop facilitation'] }
 ];
 
 const specializations = [
-  'Anxiety Disorders', 'Mood Disorders', 'Autism & SLD Assessment', 'Adolescent Issues', 'Relationship Counseling', 'Personality Analysis'
+  'Anxiety Disorders', 'Mood Disorders', 'Autism & SLD Assessment', 'Adolescent Issues', 'Relationship Counselling', 'Personality Analysis'
 ];
 
 const testimonials = [
@@ -55,7 +55,7 @@ const fallbackImage = 'https://images.unsplash.com/photo-1518020382113-a7e8fc38e
 
 const skills = [
   { name: 'Psychological Assessment', progress: 95 },
-  { name: 'Counseling Techniques', progress: 90 },
+  { name: 'Counselling Techniques', progress: 90 },
   { name: 'Communication Skills', progress: 92 },
   { name: 'Teaching Methods', progress: 88 },
   { name: 'Emotional Intelligence', progress: 96 }
@@ -150,7 +150,7 @@ export default function App() {
             >
               <p className="uppercase tracking-widest text-sm text-gold">"Mental health is not a destination, but a process."</p>
               <h2 className="mt-4 font-heading text-4xl md:text-5xl">Srishti Kaushik</h2>
-              <p className="mt-1 text-lg text-sage-700 dark:text-slate-100">Counseling Psychologist & Educator</p>
+              <p className="mt-1 text-lg text-sage-700 dark:text-slate-100">Counselling Psychologist & Educator</p>
               <p className="mt-4 text-slate-700 dark:text-slate-200 leading-relaxed">Empowering minds, nurturing emotional well-being. I combine therapy, research, and education to help you thrive with care and science.</p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <a href="#contact" className="btn-glow inline-flex items-center rounded-full bg-sage-600 px-5 py-2.5 text-white font-medium transition hover:scale-105">Book a Session</a>
@@ -160,7 +160,7 @@ export default function App() {
             <motion.div initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.8 }}>
               <div className="relative glass rounded-3xl border border-white/65 p-4 shadow-soft backdrop-blur-md overflow-hidden flex items-center justify-center" style={{ minHeight: '24rem' }}>
                 <img src={profileImage} onError={(e) => { e.currentTarget.src = fallbackImage; }} alt="Srishti Kaushik" className="max-h-[24rem] w-full rounded-2xl object-contain shadow-xl border border-slate-400" />
-                <span className="absolute -bottom-4 right-6 rounded-full bg-white px-4 py-2 text-xs font-medium uppercase tracking-wide text-sage-700 shadow">Counseling Psychologist</span>
+                <span className="absolute -bottom-4 right-6 rounded-full bg-white px-4 py-2 text-xs font-medium uppercase tracking-wide text-sage-700 shadow">counselling Psychologist</span>
               </div>
               <p className="mt-2 text-xs text-slate-300">Upload the provided image to <code>public/Srishti_Photo.jpeg</code> for exact personal portrait display. (or keep your own and update <code>profileImage</code> path in App.jsx)</p>
             </motion.div>
@@ -172,7 +172,7 @@ export default function App() {
             <div className="grid gap-6 md:grid-cols-2">
               <div>
                 <h3 className="font-heading text-3xl text-sage-700 dark:text-white">About Me</h3>
-                <p className="mt-4 leading-relaxed text-slate-700 dark:text-slate-200">I am a dedicated counseling psychologist with a mission to help individuals find healing and strength. My journey in psychology began with a passion for understanding human behavior and supporting emotional wellbeing. I create trust-filled spaces where every client feels safe and heard.</p>
+                <p className="mt-4 leading-relaxed text-slate-700 dark:text-slate-200">I am a dedicated counselling psychologist with a mission to help individuals find healing and strength. My journey in psychology began with a passion for understanding human behavior and supporting emotional wellbeing. I create trust-filled spaces where every client feels safe and heard.</p>
                 <p className="mt-3 italic text-sage-600 dark:text-sage-200">"I believe every mind deserves understanding, not judgment."</p>
               </div>
               <div className="grid gap-4">
@@ -192,7 +192,7 @@ export default function App() {
             <div className="mb-7 flex items-end justify-between gap-4">
               <div>
                 <h3 className="font-heading text-3xl text-sage-700 dark:text-white">Services</h3>
-                <p className="text-slate-600 dark:text-slate-300">Comprehensive counseling offerings for diverse needs.</p>
+                <p className="text-slate-600 dark:text-slate-300">Comprehensive counselling offerings for diverse needs.</p>
               </div>
               <a href="#contact" className="rounded-full bg-sage-600 px-5 py-2.5 text-white hover:bg-sage-700 transition">Book Session</a>
             </div>
@@ -342,7 +342,7 @@ export default function App() {
 
       <footer className="bg-white/70 dark:bg-slate-950/60 border-t border-slate-200 dark:border-slate-700">
         <div className="mx-auto max-w-6xl px-4 py-5 sm:px-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-          <span>© {new Date().getFullYear()} Srishti Kaushik · Counseling Psychology</span>
+          <span>© {new Date().getFullYear()} Srishti Kaushik · Counselling Psychology</span>
           <div className="flex gap-4">
             <a href="#" className="hover:text-sage-700">LinkedIn</a>
             <a href="mailto:srishtikaushik2610@gmail.com" className="hover:text-sage-700">Email</a>
